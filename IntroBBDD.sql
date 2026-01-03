@@ -20,4 +20,3 @@ Tip: Si quieres ver un ejemplo del operador necesario:
 SELECT *
 FROM tickets
 WHERE passenger_name LIKE'%IRINA%'
-
